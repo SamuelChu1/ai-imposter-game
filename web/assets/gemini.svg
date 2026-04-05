@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <style>
+    .gem-1 { animation: gFloat 3s ease-in-out infinite; }
+    .gem-2 { animation: gFloat 3s ease-in-out infinite 1.5s; }
+    .gem-arc { animation: gArc 3s ease-in-out infinite; }
+    @keyframes gFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-2px)} }
+    @keyframes gArc { 0%,100%{opacity:.3} 50%{opacity:.6} }
+  </style>
+  <g class="gem-1">
+    <circle cx="22" cy="26" r="7" fill="#3B82F6" opacity=".9"/>
+    <circle cx="22" cy="26" r="11" stroke="#3B82F6" stroke-width="1.5" fill="none" opacity=".3"/>
+  </g>
+  <g class="gem-2">
+    <circle cx="42" cy="26" r="7" fill="#3B82F6" opacity=".9"/>
+    <circle cx="42" cy="26" r="11" stroke="#3B82F6" stroke-width="1.5" fill="none" opacity=".3"/>
+  </g>
+  <path class="gem-arc" d="M22 37Q32 48 42 37" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path class="gem-arc" d="M18 44Q32 54 46 44" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" fill="none" opacity=".2"/>
+</svg>

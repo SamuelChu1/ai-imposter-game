@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#000000">
+  <title>AI Imposter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="game-container">
+    <div id="safe-top"></div>
+
+    <!-- Title Bar -->
+    <header id="title-bar">
+      <h1>AI IMPOSTER</h1>
+      <p id="category-label" class="hidden"></p>
+    </header>
+
+    <!-- Player Grid -->
+    <section id="player-grid" class="hidden">
+      <div class="player-card" id="player-claude" data-player="Claude">
+        <div class="card-surface">
+          <div class="avatar-container">
+            <img class="avatar-icon" src="assets/claude.svg" alt="Claude">
+          </div>
+        </div>
+        <span class="player-name">Claude</span>
+        <span class="player-model">Sonnet 4</span>
+      </div>
+      <div class="player-card" id="player-chatgpt" data-player="ChatGPT">
+        <div class="card-surface">
+          <div class="avatar-container">
+            <img class="avatar-icon" src="assets/chatgpt.svg" alt="ChatGPT">
+          </div>
+        </div>
+        <span class="player-name">ChatGPT</span>
+        <span class="player-model">GPT-4o</span>
+      </div>
+      <div class="player-card" id="player-gemini" data-player="Gemini">
+        <div class="card-surface">
+          <div class="avatar-container">
+            <img class="avatar-icon" src="assets/gemini.svg" alt="Gemini">
+          </div>
+        </div>
+        <span class="player-name">Gemini</span>
+        <span class="player-model">2.5 Flash</span>
+      </div>
+    </section>
+
+    <!-- Main content area -->
+    <section id="stage">
+      <div id="scene-hook" class="scene">
+        <p class="hook-line line-1">3 AIs got a secret word...</p>
+        <p class="hook-line line-2">one is <span class="highlight">LYING</span></p>
+      </div>
+
+      <div id="scene-clues" class="scene hidden">
+        <div id="clue-container" class="scroll-area"></div>
+      </div>
+
+      <div id="scene-discussion" class="scene hidden">
+        <div id="discussion-container" class="scroll-area"></div>
+      </div>
+
+      <div id="scene-voting" class="scene hidden">
+        <h2 class="scene-title">FINAL VOTE</h2>
+        <div id="vote-container"></div>
+      </div>
+
+      <div id="scene-reveal" class="scene hidden">
+        <div id="reveal-content"></div>
+      </div>
+
+      <div id="scene-result" class="scene hidden">
+        <div id="result-content"></div>
+      </div>
+
+      <div id="scene-end" class="scene hidden">
+        <p class="end-line">Like &amp; follow for more</p>
+        <p class="end-line big">AI BATTLES</p>
+      </div>
+
+      <div id="scene-loading" class="scene hidden">
+        <div class="spinner"></div>
+        <p class="loading-text">AIs are playing...</p>
+      </div>
+    </section>
+
+    <!-- Phase indicator -->
+    <footer id="phase-bar">
+      <p id="phase-label">TAP TO START</p>
+      <div id="progress-track">
+        <div id="progress-fill"></div>
+      </div>
+    </footer>
+
+    <div id="safe-bottom"></div>
+  </div>
+
+  <canvas id="confetti-canvas"></canvas>
+  <script src="app.js"></script>
+</body>
+</html>

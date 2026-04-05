@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <style>
+    .gpt-node { animation: gPulse 2.5s ease-in-out infinite; }
+    .gpt-node:nth-child(n+3) { animation-delay: .4s; }
+    .gpt-node:nth-child(n+5) { animation-delay: .8s; }
+    .gpt-link { animation: gLink 2.5s ease-in-out infinite; }
+    @keyframes gPulse { 0%,100%{r:3;opacity:.6} 50%{r:4;opacity:1} }
+    @keyframes gLink { 0%,100%{opacity:.2} 50%{opacity:.5} }
+  </style>
+  <circle cx="32" cy="32" r="22" stroke="#22C55E" stroke-width="1.5" fill="none" opacity=".3"/>
+  <line class="gpt-link" x1="32" y1="12" x2="50" y2="24" stroke="#22C55E" stroke-width="1.5"/>
+  <line class="gpt-link" x1="50" y1="24" x2="50" y2="40" stroke="#22C55E" stroke-width="1.5"/>
+  <line class="gpt-link" x1="50" y1="40" x2="32" y2="52" stroke="#22C55E" stroke-width="1.5"/>
+  <line class="gpt-link" x1="32" y1="52" x2="14" y2="40" stroke="#22C55E" stroke-width="1.5"/>
+  <line class="gpt-link" x1="14" y1="40" x2="14" y2="24" stroke="#22C55E" stroke-width="1.5"/>
+  <line class="gpt-link" x1="14" y1="24" x2="32" y2="12" stroke="#22C55E" stroke-width="1.5"/>
+  <line class="gpt-link" x1="32" y1="12" x2="32" y2="52" stroke="#22C55E" stroke-width="1" opacity=".2"/>
+  <line class="gpt-link" x1="14" y1="24" x2="50" y2="40" stroke="#22C55E" stroke-width="1" opacity=".2"/>
+  <line class="gpt-link" x1="50" y1="24" x2="14" y2="40" stroke="#22C55E" stroke-width="1" opacity=".2"/>
+  <circle class="gpt-node" cx="32" cy="12" r="3" fill="#22C55E"/>
+  <circle class="gpt-node" cx="50" cy="24" r="3" fill="#22C55E"/>
+  <circle class="gpt-node" cx="50" cy="40" r="3" fill="#22C55E"/>
+  <circle class="gpt-node" cx="32" cy="52" r="3" fill="#22C55E"/>
+  <circle class="gpt-node" cx="14" cy="40" r="3" fill="#22C55E"/>
+  <circle class="gpt-node" cx="14" cy="24" r="3" fill="#22C55E"/>
+  <circle cx="32" cy="32" r="5" fill="#22C55E" opacity=".9"/>
+</svg>

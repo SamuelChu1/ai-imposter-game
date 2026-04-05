@@ -3,3 +3,5 @@ anthropic
 google-generativeai
 rich
 python-dotenv
+flask
+flask-cors
